@@ -1,0 +1,6 @@
+*.venv
+*.env
+*.log
+*token.json
+*credentials.json
+whitelist.txt
